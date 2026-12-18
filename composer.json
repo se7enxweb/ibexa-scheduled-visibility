@@ -33,6 +33,11 @@
         "test": "@php vendor/bin/phpunit --colors=always"
     },
     "replace": {
-        "netgen/ibexa-scheduled-visibility": "*"
+        "netgen/ibexa-scheduled-visibility": "self.version"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-ibexa6": "3.0.x-dev"
+        }
     }
 }
